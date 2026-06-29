@@ -1,0 +1,19 @@
+# Системные файлы Windows
+Thumbs.db
+$RECYCLE.BIN/
+
+# Системные файлы macOS
+.DS_Store
+
+# Временные папки
+tmp/
+
+# Файлы резервных копий и старые версии
+*_old
+*_backup
+
+# Если есть папка node_modules (для JS-проектов)
+node_modules/
+
+# Логи
+*.log
